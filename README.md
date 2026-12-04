@@ -1,10 +1,15 @@
 <div align="center">
 
-<!-- SİNEMATİK HAREKETLİ SİBER BANNER (VİDEO KESİTİ) -->
+<!-- SİNEMATİK HAREKETLİ SİBER BANNER -->
 <img src="./assets/banner.gif" width="100%" alt="Yusuf Onuş Cyber Visor Animated Banner" />
 
 <!-- SİBER HUD KİMLİK PANELİ -->
 <img src="./assets/header-hud.svg" width="100%" alt="Yusuf Onuş HUD Başlık" />
+
+<!-- 13 SANİYELİK SİBER SOUNDTRACK EKOLAYZER BARI (0:11 - 0:24) -->
+<a href="https://youtu.be/vVg7cmeb1l4?t=11">
+  <img src="./assets/cyber-audio-bar.svg" width="100%" alt="Now Playing: Ascension (0:11 - 0:24)" />
+</a>
 
 <br/>
 
@@ -35,6 +40,12 @@ ilgi_alanı  :
   - "Oyun Geliştirme Mekanikleri & Etkileşimli Web Arayüzleri (HTML5 / CSS3)"
 hedef       : "Karmaşık problemleri temiz, hızlı ve ölçeklenebilir yazılımlara dönüştürmek."
 ```
+
+---
+
+### 🎬 Sesli Siber Kesit · `Ascension (13 sn · Sesi Aç 🔊)`
+
+https://github.com/user-attachments/assets/0ceac9ea-2a55-44b1-91c1-34f35aff5b4d
 
 ---
 

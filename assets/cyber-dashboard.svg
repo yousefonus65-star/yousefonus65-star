@@ -1,0 +1,430 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 984" width="100%" role="img" aria-label="Yusuf Onuş GitHub İstatistik ve Grafik Paneli">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b16"/>
+      <stop offset="55%" stop-color="#081020"/>
+      <stop offset="100%" stop-color="#050912"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b1528"/>
+      <stop offset="100%" stop-color="#070e1c"/>
+    </linearGradient>
+    <linearGradient id="subCardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1a31"/>
+      <stop offset="100%" stop-color="#081121"/>
+    </linearGradient>
+    <linearGradient id="outerBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="blueArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00a8ff" stop-opacity="0.42"/>
+      <stop offset="65%" stop-color="#0284c7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="goldArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.40"/>
+      <stop offset="65%" stop-color="#d97706" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="blueLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <filter id="neonBlue" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="neonGold" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.0" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="langBarClip">
+      <rect x="44" y="196" width="1112" height="14" rx="7"/>
+    </clipPath>
+    <style>
+      .f-sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Ubuntu, sans-serif; }
+      .f-mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      @keyframes drawCurve {
+        from { stroke-dashoffset: 1600; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(4px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes nodePulse {
+        0%, 100% { r: 4.5px; }
+        50% { r: 6.2px; }
+      }
+      .anim-line {
+        stroke-dasharray: 1600;
+        stroke-dashoffset: 0;
+        animation: drawCurve 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .peak-node { animation: nodePulse 2.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Cyber Frame -->
+  <rect x="2" y="2" width="1196" height="980" rx="20" fill="url(#panelBg)" stroke="url(#outerBorder)" stroke-width="1.6"/>
+
+  <!-- ========================================================= -->
+  <!-- ROW 1: TOP KPI CARDS (y=20..124)                          -->
+  <!-- ========================================================= -->
+  <g transform="translate(20, 20)">
+    <!-- Card 1: Contributions -->
+    <g transform="translate(0, 0)">
+      <rect width="278" height="104" rx="14" fill="url(#subCardBg)" stroke="#163056" stroke-width="1.3"/>
+      <rect x="0" y="22" width="3.5" height="60" rx="1.75" fill="#38bdf8"/>
+      <circle cx="40" cy="52" r="20" fill="#0c2544" stroke="#0284c7" stroke-width="1.1"/>
+      <text x="40" y="59" text-anchor="middle" class="f-sans" font-size="20">⚡</text>
+      <text x="72" y="58" class="f-sans" font-size="31" font-weight="800" fill="#38bdf8">31</text>
+      <text x="260" y="45" text-anchor="end" class="f-sans" font-size="14" font-weight="700" fill="#f1f5f9">Contributions</text>
+      <text x="260" y="66" text-anchor="end" class="f-sans" font-size="11.5" fill="#94a3b8">(Son 1 Yıl Katkı)</text>
+    </g>
+
+    <!-- Card 2: Commits -->
+    <g transform="translate(294, 0)">
+      <rect width="278" height="104" rx="14" fill="url(#subCardBg)" stroke="#1e2a54" stroke-width="1.3"/>
+      <rect x="0" y="22" width="3.5" height="60" rx="1.75" fill="#818cf8"/>
+      <circle cx="40" cy="52" r="20" fill="#161b40" stroke="#6366f1" stroke-width="1.1"/>
+      <text x="40" y="59" text-anchor="middle" class="f-sans" font-size="19">💻</text>
+      <text x="72" y="58" class="f-sans" font-size="31" font-weight="800" fill="#818cf8">26</text>
+      <text x="260" y="45" text-anchor="end" class="f-sans" font-size="14" font-weight="700" fill="#f1f5f9">Commits</text>
+      <text x="260" y="66" text-anchor="end" class="f-sans" font-size="11.5" fill="#94a3b8">(Kod Kaydı · Son 1 Yıl)</text>
+    </g>
+
+    <!-- Card 3: Repositories -->
+    <g transform="translate(588, 0)">
+      <rect width="278" height="104" rx="14" fill="url(#subCardBg)" stroke="#3b2a14" stroke-width="1.3"/>
+      <rect x="0" y="22" width="3.5" height="60" rx="1.75" fill="#fbbf24"/>
+      <circle cx="40" cy="52" r="20" fill="#291d0c" stroke="#d97706" stroke-width="1.1"/>
+      <text x="40" y="59" text-anchor="middle" class="f-sans" font-size="19">📦</text>
+      <text x="72" y="58" class="f-sans" font-size="31" font-weight="800" fill="#fbbf24">4</text>
+      <text x="260" y="45" text-anchor="end" class="f-sans" font-size="14" font-weight="700" fill="#f1f5f9">Repositories</text>
+      <text x="260" y="66" text-anchor="end" class="f-sans" font-size="11.5" fill="#94a3b8">(Açık Kaynak Proje)</text>
+    </g>
+
+    <!-- Card 4: Starred / Tech Focus -->
+    <g transform="translate(882, 0)">
+      <rect width="278" height="104" rx="14" fill="url(#subCardBg)" stroke="#133836" stroke-width="1.3"/>
+      <rect x="0" y="22" width="3.5" height="60" rx="1.75" fill="#2dd4bf"/>
+      <circle cx="40" cy="52" r="20" fill="#0b2928" stroke="#0d9488" stroke-width="1.1"/>
+      <text x="40" y="59" text-anchor="middle" class="f-sans" font-size="19">⭐</text>
+      <text x="72" y="58" class="f-sans" font-size="31" font-weight="800" fill="#2dd4bf">4</text>
+      <text x="260" y="45" text-anchor="end" class="f-sans" font-size="14" font-weight="700" fill="#f1f5f9">Stars &amp; Starred</text>
+      <text x="260" y="66" text-anchor="end" class="f-sans" font-size="11.5" fill="#94a3b8">(Yıldız Etkileşimi)</text>
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- ROW 2: LANGUAGES & TECH STACK (y=142..288)                -->
+  <!-- ========================================================= -->
+  <rect x="20" y="142" width="1160" height="146" rx="16" fill="url(#cardBg)" stroke="#152847" stroke-width="1.3"/>
+  <text x="44" y="176" class="f-sans" font-size="17" font-weight="700" fill="#38bdf8">
+    Kullanılan Diller &amp; Teknolojiler · Languages &amp; Stack
+  </text>
+  <text x="1156" y="176" text-anchor="end" class="f-mono" font-size="11.5" fill="#64748b">
+    GitHub API · Proje &amp; Kod Dağılımı
+  </text>
+
+  <!-- Stacked Multi-Language Progress Bar -->
+  <rect x="44" y="196" width="1112" height="14" rx="7" fill="#0f1b31"/>
+  <g clip-path="url(#langBarClip)">
+    <!-- PHP 38.5% = 428px -->
+    <rect x="44" y="196" width="428" height="14" fill="#6366f1"/>
+    <!-- C# / .NET 31.5% = 350px -->
+    <rect x="472" y="196" width="350" height="14" fill="#0ea5e9"/>
+    <!-- HTML5 & CSS3 16.0% = 178px -->
+    <rect x="822" y="196" width="178" height="14" fill="#f59e0b"/>
+    <!-- Algoritma & Otomasyon (JS/Actions) 8.5% = 95px -->
+    <rect x="1000" y="196" width="95" height="14" fill="#14b8a6"/>
+    <!-- Markdown / Git 5.5% = 61px -->
+    <rect x="1095" y="196" width="61" height="14" fill="#94a3b8"/>
+  </g>
+
+  <!-- Language Legend (2 rows / 5 items) -->
+  <g transform="translate(44, 238)" class="f-sans" font-size="13.5">
+    <circle cx="7" cy="-4.5" r="5.5" fill="#6366f1"/>
+    <text x="20" y="0" font-weight="700" fill="#e2e8f0">PHP 8</text>
+    <text x="66" y="0" fill="#94a3b8">38.5%</text>
+
+    <circle cx="242" cy="-4.5" r="5.5" fill="#0ea5e9"/>
+    <text x="255" y="0" font-weight="700" fill="#e2e8f0">C# (.NET WinForms)</text>
+    <text x="392" y="0" fill="#94a3b8">31.5%</text>
+
+    <circle cx="516" cy="-4.5" r="5.5" fill="#f59e0b"/>
+    <text x="529" y="0" font-weight="700" fill="#e2e8f0">HTML5 &amp; CSS3</text>
+    <text x="632" y="0" fill="#94a3b8">16.0%</text>
+
+    <circle cx="754" cy="-4.5" r="5.5" fill="#14b8a6"/>
+    <text x="767" y="0" font-weight="700" fill="#e2e8f0">Otomasyon &amp; JS</text>
+    <text x="881" y="0" fill="#94a3b8">8.5%</text>
+
+    <circle cx="972" cy="-4.5" r="5.5" fill="#94a3b8"/>
+    <text x="985" y="0" font-weight="700" fill="#e2e8f0">Markdown</text>
+    <text x="1062" y="0" fill="#94a3b8">5.5%</text>
+  </g>
+  <text x="44" y="269" class="f-sans" font-size="11.5" fill="#64748b">
+    Aktif Odak: Kural Tabanlı Simülasyon Motorları (PHP) · Masaüstü Görsel Programlama (C# WinForms) · Modern Web Arayüzleri
+  </text>
+
+  <!-- ========================================================= -->
+  <!-- ROW 3: CONTRIBUTION STREAK (y=306..450)                   -->
+  <!-- ========================================================= -->
+  <rect x="20" y="306" width="1160" height="144" rx="16" fill="url(#cardBg)" stroke="#152847" stroke-width="1.3"/>
+  <text x="44" y="340" class="f-sans" font-size="17" font-weight="700" fill="#38bdf8">
+    Katkı Serisi &amp; İstikrar · Contribution Streak
+  </text>
+  <text x="1156" y="340" text-anchor="end" class="f-mono" font-size="11.5" fill="#64748b">
+    Otomatik Takip · GitHub GraphQL
+  </text>
+
+  <g transform="translate(44, 356)">
+    <!-- Sub-card 1: Current Streak -->
+    <g transform="translate(0, 0)">
+      <rect width="356" height="74" rx="12" fill="url(#subCardBg)" stroke="#1c355e" stroke-width="1.2"/>
+      <text x="24" y="46" class="f-sans" font-size="24">🔥</text>
+      <text x="64" y="48" class="f-sans" font-size="29" font-weight="800" fill="#38bdf8">1</text>
+      <text x="334" y="34" text-anchor="end" class="f-sans" font-size="13.5" font-weight="700" fill="#f1f5f9">Current</text>
+      <text x="334" y="54" text-anchor="end" class="f-sans" font-size="11.5" fill="#94a3b8">(Güncel Seri · gün)</text>
+    </g>
+
+    <!-- Sub-card 2: Longest Streak -->
+    <g transform="translate(378, 0)">
+      <rect width="356" height="74" rx="12" fill="url(#subCardBg)" stroke="#3d2c14" stroke-width="1.2"/>
+      <text x="24" y="46" class="f-sans" font-size="24">🏆</text>
+      <text x="64" y="48" class="f-sans" font-size="29" font-weight="800" fill="#fbbf24">2</text>
+      <text x="334" y="34" text-anchor="end" class="f-sans" font-size="13.5" font-weight="700" fill="#f1f5f9">Longest</text>
+      <text x="334" y="54" text-anchor="end" class="f-sans" font-size="11.5" fill="#94a3b8">(En Uzun Seri · gün)</text>
+    </g>
+
+    <!-- Sub-card 3: Annual Contributions -->
+    <g transform="translate(756, 0)">
+      <rect width="356" height="74" rx="12" fill="url(#subCardBg)" stroke="#163b3a" stroke-width="1.2"/>
+      <text x="24" y="46" class="f-sans" font-size="23">📅</text>
+      <text x="64" y="48" class="f-sans" font-size="29" font-weight="800" fill="#2dd4bf">31</text>
+      <text x="334" y="34" text-anchor="end" class="f-sans" font-size="13.5" font-weight="700" fill="#f1f5f9">Contributions</text>
+      <text x="334" y="54" text-anchor="end" class="f-sans" font-size="11.5" fill="#94a3b8">(Son 1 Yıl Toplam Katkı)</text>
+    </g>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- ROW 4: CONTRIBUTION LINE & AREA GRAPH (y=468..714)        -->
+  <!-- ========================================================= -->
+  <rect x="20" y="468" width="1160" height="246" rx="16" fill="url(#cardBg)" stroke="#152847" stroke-width="1.3"/>
+  <text x="44" y="502" class="f-sans" font-size="17" font-weight="700" fill="#38bdf8">
+    Katkı Grafiği · Contributions
+  </text>
+  <text x="1156" y="502" text-anchor="end" class="f-sans" font-size="12.5" fill="#94a3b8">
+    4 Ara <tspan fill="#38bdf8" font-weight="700">+3</tspan> · Son 14 gün <tspan fill="#38bdf8" font-weight="700">+30</tspan> · Son 1 yıl <tspan fill="#f8fafc" font-weight="700">31</tspan>
+  </text>
+
+  <!-- Chart Grid (x=64..1136, y=532..668, spanX=1072, 14 intervals = 76.57px each) -->
+  <!-- Dates: 20 Kas .. 4 Ara (15 days: index 0..14) -->
+  <!-- Values: [0, 0, 0, 0, 0, 4, 0, 23, 0, 0, 0, 0, 0, 0, 3] (max=24 -> scaleY = 126/24 = 5.25px per unit, baseY=666) -->
+  <g stroke="#132542" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="64" y1="540" x2="1136" y2="540"/>
+    <line x1="64" y1="582" x2="1136" y2="582"/>
+    <line x1="64" y1="624" x2="1136" y2="624"/>
+    <line x1="64" y1="666" x2="1136" y2="666" stroke-dasharray="none" stroke="#1c355c"/>
+  </g>
+
+  <!-- Area Fill under Contribution Graph -->
+  <polygon fill="url(#blueArea)" points="
+    64,666
+    140.6,666
+    217.1,666
+    293.7,666
+    370.3,666
+    446.9,645
+    523.4,666
+    600.0,545.2
+    676.6,666
+    753.1,666
+    829.7,666
+    906.3,666
+    982.9,666
+    1059.4,666
+    1136,650.2
+    1136,666
+  "/>
+
+  <!-- Glowing Polyline -->
+  <polyline class="anim-line" fill="none" stroke="url(#blueLine)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonBlue)" points="
+    64,666
+    140.6,666
+    217.1,666
+    293.7,666
+    370.3,666
+    446.9,645
+    523.4,666
+    600.0,545.2
+    676.6,666
+    753.1,666
+    829.7,666
+    906.3,666
+    982.9,666
+    1059.4,666
+    1136,650.2
+  "/>
+
+  <!-- Data Nodes & Labels -->
+  <g fill="#081224" stroke="#38bdf8" stroke-width="2">
+    <circle cx="64" cy="666" r="3.5"/>
+    <circle cx="140.6" cy="666" r="3.5"/>
+    <circle cx="217.1" cy="666" r="3.5"/>
+    <circle cx="293.7" cy="666" r="3.5"/>
+    <circle cx="370.3" cy="666" r="3.5"/>
+    <circle cx="446.9" cy="645" r="4.5" fill="#0ea5e9"/>
+    <circle cx="523.4" cy="666" r="3.5"/>
+    <circle class="peak-node" cx="600.0" cy="545.2" r="5" fill="#38bdf8"/>
+    <circle cx="676.6" cy="666" r="3.5"/>
+    <circle cx="753.1" cy="666" r="3.5"/>
+    <circle cx="829.7" cy="666" r="3.5"/>
+    <circle cx="906.3" cy="666" r="3.5"/>
+    <circle cx="982.9" cy="666" r="3.5"/>
+    <circle cx="1059.4" cy="666" r="3.5"/>
+    <circle class="peak-node" cx="1136" cy="650.2" r="4.5" fill="#38bdf8"/>
+  </g>
+
+  <!-- Value Labels on Active Days -->
+  <g class="f-sans" font-size="12" font-weight="700" fill="#e0f2fe" text-anchor="middle">
+    <text x="446.9" y="633">4</text>
+    <text x="600.0" y="532" fill="#7dd3fc" font-size="13">23</text>
+    <text x="1136" y="638">3</text>
+  </g>
+
+  <!-- X-Axis Date Labels -->
+  <g class="f-sans" font-size="11.5" fill="#64748b" text-anchor="middle">
+    <text x="64" y="692">20 Kas</text>
+    <text x="217.1" y="692">22 Kas</text>
+    <text x="370.3" y="692">24 Kas</text>
+    <text x="446.9" y="692" fill="#94a3b8">25 Kas</text>
+    <text x="600.0" y="692" fill="#38bdf8" font-weight="600">27 Kas</text>
+    <text x="753.1" y="692">29 Kas</text>
+    <text x="906.3" y="692">1 Ara</text>
+    <text x="1059.4" y="692">3 Ara</text>
+    <text x="1136" y="692" fill="#38bdf8" font-weight="600">4 Ara</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- ROW 5: DUAL TELEMETRY: REPO BREAKDOWN & VELOCITY GRAPH    -->
+  <!-- ========================================================= -->
+  <!-- Left Card: Project Commit & Complexity Breakdown -->
+  <rect x="20" y="732" width="570" height="232" rx="16" fill="url(#cardBg)" stroke="#152847" stroke-width="1.3"/>
+  <text x="44" y="766" class="f-sans" font-size="16.5" font-weight="700" fill="#fbbf24">
+    Proje Aktivite Dağılımı · Repositories
+  </text>
+  <text x="566" y="766" text-anchor="end" class="f-mono" font-size="11" fill="#64748b">
+    Commit Yoğunluğu
+  </text>
+
+  <g transform="translate(44, 790)" class="f-sans">
+    <!-- Repo 1 -->
+    <text x="0" y="13" font-size="12.5" font-weight="700" fill="#e2e8f0">001-251701040 · Kantinde Kaos (PHP)</text>
+    <text x="522" y="13" text-anchor="end" font-size="12" font-weight="700" fill="#818cf8">14 commit · 54%</text>
+    <rect x="0" y="20" width="522" height="8" rx="4" fill="#0f1c33"/>
+    <rect x="0" y="20" width="282" height="8" rx="4" fill="#6366f1"/>
+
+    <!-- Repo 2 -->
+    <g transform="translate(0, 40)">
+      <text x="0" y="13" font-size="12.5" font-weight="700" fill="#e2e8f0">vize-yusuf-onus · Görsel Prog. (C# WinForms)</text>
+      <text x="522" y="13" text-anchor="end" font-size="12" font-weight="700" fill="#38bdf8">5 commit · 19%</text>
+      <rect x="0" y="20" width="522" height="8" rx="4" fill="#0f1c33"/>
+      <rect x="0" y="20" width="115" height="8" rx="4" fill="#0ea5e9"/>
+    </g>
+
+    <!-- Repo 3 -->
+    <g transform="translate(0, 80)">
+      <text x="0" y="13" font-size="12.5" font-weight="700" fill="#e2e8f0">yousefonus65-star · Siber Profil &amp; Otomasyon</text>
+      <text x="522" y="13" text-anchor="end" font-size="12" font-weight="700" fill="#fbbf24">5 commit · 19%</text>
+      <rect x="0" y="20" width="522" height="8" rx="4" fill="#0f1c33"/>
+      <rect x="0" y="20" width="115" height="8" rx="4" fill="#f59e0b"/>
+    </g>
+
+    <!-- Repo 4 -->
+    <g transform="translate(0, 120)">
+      <text x="0" y="13" font-size="12.5" font-weight="700" fill="#e2e8f0">YusufOnus · Yazılım &amp; Git Çalışmaları</text>
+      <text x="522" y="13" text-anchor="end" font-size="12" font-weight="700" fill="#2dd4bf">2 commit · 8%</text>
+      <rect x="0" y="20" width="522" height="8" rx="4" fill="#0f1c33"/>
+      <rect x="0" y="20" width="52" height="8" rx="4" fill="#14b8a6"/>
+    </g>
+  </g>
+
+  <!-- Right Card: Development Momentum & Profile Engagement Graph -->
+  <rect x="610" y="732" width="570" height="232" rx="16" fill="url(#cardBg)" stroke="#152847" stroke-width="1.3"/>
+  <text x="634" y="766" class="f-sans" font-size="16.5" font-weight="700" fill="#fbbf24">
+    Geliştirme İvmesi · Cumulative Growth
+  </text>
+  <text x="1156" y="766" text-anchor="end" class="f-sans" font-size="12" fill="#94a3b8">
+    Kümülatif Katkı <tspan fill="#fbbf24" font-weight="700">1 → 31</tspan>
+  </text>
+
+  <!-- Right Mini Chart Grid (x=646..1144, y=798..918) -->
+  <g stroke="#132542" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="646" y1="804" x2="1144" y2="804"/>
+    <line x1="646" y1="842" x2="1144" y2="842"/>
+    <line x1="646" y1="880" x2="1144" y2="880"/>
+    <line x1="646" y1="918" x2="1144" y2="918" stroke-dasharray="none" stroke="#2c2416"/>
+  </g>
+
+  <!-- Cumulative Growth Curve: Oca (1) -> Eki (1) -> 22 Kas (1) -> 25 Kas (5) -> 27 Kas (28) -> 4 Ara (31) -->
+  <polygon fill="url(#goldArea)" points="
+    646,914
+    745.6,914
+    845.2,899
+    944.8,815
+    1044.4,815
+    1144,804
+    1144,918
+    646,918
+  "/>
+  <polyline class="anim-line" fill="none" stroke="url(#goldLine)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonGold)" points="
+    646,914
+    745.6,914
+    845.2,899
+    944.8,815
+    1044.4,815
+    1144,804
+  "/>
+
+  <g fill="#1c1408" stroke="#fbbf24" stroke-width="2">
+    <circle cx="646" cy="914" r="3.8"/>
+    <circle cx="745.6" cy="914" r="3.8"/>
+    <circle cx="845.2" cy="899" r="4.2"/>
+    <circle cx="944.8" cy="815" r="4.8" fill="#f59e0b"/>
+    <circle cx="1044.4" cy="815" r="4.0"/>
+    <circle class="peak-node" cx="1144" cy="804" r="5.0" fill="#fbbf24"/>
+  </g>
+
+  <g class="f-sans" font-size="11.5" font-weight="700" fill="#fef3c7" text-anchor="middle">
+    <text x="646" y="903">1</text>
+    <text x="845.2" y="888">5</text>
+    <text x="944.8" y="803">28</text>
+    <text x="1144" y="792" fill="#fde68a">31</text>
+  </g>
+
+  <g class="f-sans" font-size="11" fill="#64748b" text-anchor="middle">
+    <text x="646" y="942">Oca '26</text>
+    <text x="745.6" y="942">20 Kas</text>
+    <text x="845.2" y="942">25 Kas</text>
+    <text x="944.8" y="942" fill="#fbbf24">27 Kas</text>
+    <text x="1044.4" y="942">1 Ara</text>
+    <text x="1144" y="942" fill="#fbbf24" font-weight="600">4 Ara</text>
+  </g>
+</svg>

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 148" width="100%" role="img" aria-label="Yusuf Onuş Cyber HUD Header">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b16"/>
+      <stop offset="50%" stop-color="#091224"/>
+      <stop offset="100%" stop-color="#070c18"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0099ff" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#1e3a5f" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00a8ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .font-main { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Ubuntu, sans-serif; }
+      .font-mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; r: 4.5px; }
+        50% { opacity: 0.45; r: 6.5px; }
+      }
+      @keyframes pulseRing {
+        0% { opacity: 0.75; r: 5px; }
+        100% { opacity: 0; r: 14px; }
+      }
+      @keyframes sweepLine {
+        0% { transform: translateX(-420px); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { transform: translateX(1220px); opacity: 0; }
+      }
+      .status-dot { animation: pulseDot 2.4s ease-in-out infinite; }
+      .status-ring { animation: pulseRing 2.4s ease-out infinite; }
+      .scanner { animation: sweepLine 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    </style>
+  </defs>
+
+  <!-- Card Base -->
+  <rect x="2" y="2" width="1196" height="144" rx="16" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.6"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#13233f" stroke-width="0.7" opacity="0.55">
+    <line x1="20" y1="44" x2="1180" y2="44"/>
+    <line x1="20" y1="98" x2="1180" y2="98"/>
+    <line x1="880" y1="14" x2="880" y2="134" stroke-dasharray="3 4"/>
+  </g>
+
+  <!-- Animated Top Energy Sweep -->
+  <rect class="scanner" x="0" y="1.5" width="360" height="2.2" rx="1" fill="url(#scanGrad)"/>
+
+  <!-- Cyber HUD Corner Brackets -->
+  <path d="M 2 26 L 2 12 Q 2 2 12 2 L 32 2" fill="none" stroke="#00a8ff" stroke-width="2.6" filter="url(#softGlow)"/>
+  <path d="M 1168 146 L 1188 146 Q 1198 146 1198 136 L 1198 122" fill="none" stroke="#f59e0b" stroke-width="2.6" filter="url(#softGlow)"/>
+
+  <!-- Top Telemetry Row -->
+  <circle class="status-ring" cx="34" cy="26" r="6" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle class="status-dot" cx="34" cy="26" r="4.5" fill="#38bdf8"/>
+  <text x="48" y="30" class="font-mono" font-size="11.5" font-weight="600" fill="#7dd3fc" letter-spacing="1.2">
+    SYS.ONLINE // BAYBURT ÜNİVERSİTESİ · BİLGİSAYAR PROGRAMCILIĞI
+  </text>
+  <text x="1174" y="30" text-anchor="end" class="font-mono" font-size="11.5" fill="#f59e0b" letter-spacing="1">
+    BAYBURT, TR · @yousefonus65-star
+  </text>
+
+  <!-- Main Name & Role -->
+  <text x="28" y="79" class="font-main" font-size="30" font-weight="800" fill="#f8fafc" letter-spacing="0.8">
+    YUSUF ONUŞ
+  </text>
+  <text x="236" y="78" class="font-main" font-size="16" font-weight="500" fill="#94a3b8">
+    — Yazılım &amp; Oyun Geliştirme · Algoritmik Sistemler · Masaüstü &amp; Web Uygulamaları
+  </text>
+
+  <!-- Right Telemetry Badge -->
+  <g transform="translate(904, 53)">
+    <rect x="0" y="0" width="268" height="34" rx="8" fill="#0d1b33" stroke="#1e3a5f" stroke-width="1.2"/>
+    <text x="134" y="21.5" text-anchor="middle" class="font-mono" font-size="12" font-weight="600" fill="#38bdf8">
+      ⚡ HEDEF: FULL-STACK &amp; GAME DEV
+    </text>
+  </g>
+
+  <!-- Bottom Skill Pills -->
+  <g transform="translate(28, 109)" class="font-main" font-size="12" font-weight="600">
+    <!-- Pill 1 -->
+    <rect x="0" y="0" width="212" height="26" rx="13" fill="#0b1d36" stroke="#0284c7" stroke-width="1.1"/>
+    <circle cx="15" cy="13" r="3.5" fill="#38bdf8"/>
+    <text x="26" y="17.2" fill="#e0f2fe">C# &amp; .NET Windows Forms</text>
+
+    <!-- Pill 2 -->
+    <rect x="224" y="0" width="248" height="26" rx="13" fill="#131633" stroke="#6366f1" stroke-width="1.1"/>
+    <circle cx="239" cy="13" r="3.5" fill="#818cf8"/>
+    <text x="250" y="17.2" fill="#e0e7ff">PHP 8 · Simülasyon &amp; Algoritma</text>
+
+    <!-- Pill 3 -->
+    <rect x="484" y="0" width="186" height="26" rx="13" fill="#23190b" stroke="#d97706" stroke-width="1.1"/>
+    <circle cx="499" cy="13" r="3.5" fill="#fbbf24"/>
+    <text x="510" y="17.2" fill="#fef3c7">HTML5 &amp; CSS3 · Web UI</text>
+
+    <!-- Pill 4 -->
+    <rect x="682" y="0" width="218" height="26" rx="13" fill="#092222" stroke="#0d9488" stroke-width="1.1"/>
+    <circle cx="697" cy="13" r="3.5" fill="#2dd4bf"/>
+    <text x="708" y="17.2" fill="#ccfbf1">Oyun Mantığı &amp; Kural Motoru</text>
+
+    <!-- Pill 5 -->
+    <rect x="912" y="0" width="260" height="26" rx="13" fill="#171926" stroke="#475569" stroke-width="1.1"/>
+    <circle cx="927" cy="13" r="3.5" fill="#94a3b8"/>
+    <text x="938" y="17.2" fill="#e2e8f0">Git · GitHub Actions Otomasyonu</text>
+  </g>
+</svg>

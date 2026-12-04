@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 190" width="100%" role="img" aria-label="Görsel Programlama C# Windows Forms Projesi">
+  <defs>
+    <linearGradient id="bgW" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091124"/>
+      <stop offset="100%" stop-color="#060b16"/>
+    </linearGradient>
+    <linearGradient id="accentW" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <style>
+      .f { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+      .m { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="577" height="187" rx="16" fill="url(#bgW)" stroke="#1e325c" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="577" height="4" rx="2" fill="url(#accentW)"/>
+
+  <!-- Header -->
+  <text x="26" y="40" class="f" font-size="18" font-weight="800" fill="#f8fafc">🖥️ Görsel Programlama · WinForms</text>
+  <rect x="444" y="21" width="110" height="24" rx="12" fill="#261b0c" stroke="#f59e0b" stroke-width="1"/>
+  <text x="499" y="37" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#fde68a">MASAÜSTÜ UI</text>
+
+  <!-- Description -->
+  <text x="26" y="72" class="f" font-size="13" fill="#94a3b8">
+    C# ve .NET Windows Forms mimarisiyle geliştirilen olay güdümlü
+  </text>
+  <text x="26" y="92" class="f" font-size="13" fill="#94a3b8">
+    (event-driven) masaüstü uygulama ve kullanıcı arayüzü çalışmaları.
+  </text>
+
+  <!-- Highlights -->
+  <g transform="translate(26, 112)" class="m" font-size="11">
+    <rect x="0" y="0" width="138" height="24" rx="6" fill="#0d1b36" stroke="#1e3a5f"/>
+    <text x="69" y="16" text-anchor="middle" fill="#7dd3fc">⚙️ .NET Framework</text>
+
+    <rect x="148" y="0" width="156" height="24" rx="6" fill="#0d1b36" stroke="#1e3a5f"/>
+    <text x="226" y="16" text-anchor="middle" fill="#fbbf24">🪟 Windows Forms UI</text>
+  </g>
+
+  <!-- Footer Language & Link hint -->
+  <circle cx="33" cy="162" r="5.5" fill="#0ea5e9"/>
+  <text x="46" y="166.5" class="f" font-size="12.5" font-weight="700" fill="#e2e8f0">C# · .NET Masaüstü Geliştirme</text>
+  <text x="554" y="166.5" text-anchor="end" class="m" font-size="11.5" fill="#fbbf24">İncele →</text>
+</svg>

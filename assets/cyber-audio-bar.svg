@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="100%" role="img" aria-label="Now Playing: Ascension (0:11 - 0:24)">
+  <defs>
+    <linearGradient id="audioBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070d1b"/>
+      <stop offset="50%" stop-color="#0b162c"/>
+      <stop offset="100%" stop-color="#09101f"/>
+    </linearGradient>
+    <linearGradient id="audioBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="eqGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="60%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="progFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <style>
+      .f-sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Ubuntu, sans-serif; }
+      .f-mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      @keyframes eqA { 0%, 100% { transform: scaleY(0.28); } 50% { transform: scaleY(1.0); } }
+      @keyframes eqB { 0%, 100% { transform: scaleY(0.85); } 45% { transform: scaleY(0.22); } }
+      @keyframes eqC { 0%, 100% { transform: scaleY(0.42); } 35% { transform: scaleY(0.95); } 75% { transform: scaleY(0.30); } }
+      @keyframes eqD { 0%, 100% { transform: scaleY(0.92); } 60% { transform: scaleY(0.32); } }
+      @keyframes playRing { 0%, 100% { opacity: 0.35; r: 20px; } 50% { opacity: 0.85; r: 22.5px; } }
+      @keyframes scrubMove { 0% { transform: translateX(0px); } 100% { transform: translateX(156px); } }
+      @keyframes scrubBar { 0% { width: 4px; } 100% { width: 160px; } }
+      .bar { transform-box: fill-box; transform-origin: bottom; }
+      .b1 { animation: eqA 0.85s ease-in-out infinite; }
+      .b2 { animation: eqB 0.72s ease-in-out infinite; }
+      .b3 { animation: eqC 0.96s ease-in-out infinite; }
+      .b4 { animation: eqD 0.66s ease-in-out infinite; }
+      .b5 { animation: eqA 0.78s ease-in-out infinite 0.2s; }
+      .b6 { animation: eqC 0.88s ease-in-out infinite 0.15s; }
+      .p-ring { animation: playRing 2.2s ease-in-out infinite; }
+      .s-dot { animation: scrubMove 13s linear infinite; }
+      .s-fill { animation: scrubBar 13s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Container -->
+  <rect x="2" y="2" width="1196" height="72" rx="14" fill="url(#audioBg)" stroke="url(#audioBorder)" stroke-width="1.5"/>
+
+  <!-- Play Icon Circle -->
+  <circle class="p-ring" cx="42" cy="38" r="21" fill="none" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="42" cy="38" r="17" fill="#0d2240" stroke="#0ea5e9" stroke-width="1.4"/>
+  <polygon points="38,30 38,46 51,38" fill="#38bdf8"/>
+
+  <!-- 12 Animated Neon Equalizer Bars -->
+  <g transform="translate(76, 20)" fill="url(#eqGrad)">
+    <rect class="bar b1" x="0"  y="0" width="4.5" height="36" rx="2.2"/>
+    <rect class="bar b2" x="8"  y="0" width="4.5" height="36" rx="2.2"/>
+    <rect class="bar b3" x="16" y="0" width="4.5" height="36" rx="2.2"/>
+    <rect class="bar b4" x="24" y="0" width="4.5" height="36" rx="2.2"/>
+    <rect class="bar b5" x="32" y="0" width="4.5" height="36" rx="2.2"/>
+    <rect class="bar b6" x="40" y="0" width="4.5" height="36" rx="2.2"/>
+    <rect class="bar b2" x="48" y="0" width="4.5" height="36" rx="2.2"/>
+    <rect class="bar b1" x="56" y="0" width="4.5" height="36" rx="2.2"/>
+    <rect class="bar b4" x="64" y="0" width="4.5" height="36" rx="2.2"/>
+    <rect class="bar b3" x="72" y="0" width="4.5" height="36" rx="2.2"/>
+    <rect class="bar b5" x="80" y="0" width="4.5" height="36" rx="2.2"/>
+    <rect class="bar b2" x="88" y="0" width="4.5" height="36" rx="2.2"/>
+  </g>
+
+  <!-- Track Title & Subtitle -->
+  <text x="186" y="29" class="f-mono" font-size="10.5" font-weight="700" fill="#38bdf8" letter-spacing="1.1">
+    🎵 PROFILE THEME // 0:11 – 0:24 KESİTİ (13 SN)
+  </text>
+  <text x="186" y="52" class="f-sans" font-size="15.5" font-weight="800" fill="#f8fafc">
+    Ascension <tspan font-weight="500" fill="#94a3b8">— Erick Aleixo (The Strongest Battlegrounds OST)</tspan>
+  </text>
+
+  <!-- 13-Second Live Scrubber Simulation (0:11 -> 0:24) -->
+  <g transform="translate(736, 26)">
+    <text x="0" y="16" class="f-mono" font-size="11.5" font-weight="700" fill="#7dd3fc">0:11</text>
+    <rect x="38" y="9" width="160" height="6" rx="3" fill="#132544"/>
+    <rect class="s-fill" x="38" y="9" width="80" height="6" rx="3" fill="url(#progFill)"/>
+    <circle class="s-dot" cx="40" cy="12" r="5" fill="#fbbf24" stroke="#081020" stroke-width="1.5"/>
+    <text x="208" y="16" class="f-mono" font-size="11.5" font-weight="700" fill="#fbbf24">0:24</text>
+  </g>
+
+  <!-- Action Pill -->
+  <g transform="translate(1008, 21)">
+    <rect width="168" height="34" rx="17" fill="#1d180c" stroke="#f59e0b" stroke-width="1.3"/>
+    <text x="84" y="21.5" text-anchor="middle" class="f-sans" font-size="12" font-weight="800" fill="#fde68a">
+      🔊 SESLİ AÇ (0:11) ↗
+    </text>
+  </g>
+</svg>

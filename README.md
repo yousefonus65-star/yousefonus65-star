@@ -1,30 +1,81 @@
-# Merhaba, ben Yusuf Onuş 👋
+<div align="center">
 
-🎓 **Bayburt Üniversitesi** · Bilgisayar Programcılığı Öğrencisi  
-💻 Yazılım ve **oyun geliştirme** alanlarında kendimi geliştiriyor, algoritmik problem çözme ve masaüstü/web uygulamaları üzerine projeler üretiyorum.
+<!-- SİNEMATİK HAREKETLİ SİBER BANNER (VİDEO KESİTİ) -->
+<img src="./assets/banner.gif" width="100%" alt="Yusuf Onuş Cyber Visor Animated Banner" />
 
----
+<!-- SİBER HUD KİMLİK PANELİ -->
+<img src="./assets/header-hud.svg" width="100%" alt="Yusuf Onuş HUD Başlık" />
 
-### 🛠️ İlgilendiğim Teknolojiler & Araçlar
+<br/>
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET WinForms](https://img.shields.io/badge/Windows%20Forms-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Web](https://img.shields.io/badge/HTML5%20%26%20CSS3-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<!-- HIZLI BAĞLANTI & CANLI GÖRÜNTÜLENME ROZETLERİ -->
+<p align="center">
+  <a href="https://github.com/yousefonus65-star?tab=repositories">
+    <img src="https://img.shields.io/badge/PROJELERİM-4%20AKTİF%20REPO-0284c7?style=for-the-badge&logo=github&logoColor=white&labelColor=091224" alt="Projelerim" />
+  </a>
+  <a href="mailto:yousefonus65@gmail.com">
+    <img src="https://img.shields.io/badge/İLETİŞİM-yousefonus65%40gmail.com-f59e0b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=091224" alt="E-Posta" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=yousefonus65-star&label=PROF%C4%B0L%20G%C3%96R%C3%9CNT%C3%9CLENME&color=0ea5e9&style=for-the-badge" alt="Profil Görüntülenme" />
+</p>
 
----
-
-### 🚀 Öne Çıkan Çalışmalar
-
-| Proje | Açıklama | Teknolojiler |
-| :--- | :--- | :--- |
-| **[001-251701040](https://github.com/yousefonus65-star/001-251701040)** | **Kantinde Kaos · Kara Kutu** — 20 kurallı dinamik fiyatlandırma, stok, olay ve memnuniyet simülasyon motoru | `PHP 8` · `Algoritma` |
-| **[vize-yusuf-onus](https://github.com/yousefonus65-star/vize-yusuf-onus)** | **Görsel Programlama Projesi** — Masaüstü arayüz ve uygulama geliştirme çalışması | `C#` · `Windows Forms` |
+</div>
 
 ---
 
-### 📫 İletişim
+### ⚡ Hakkımda · `whoami`
 
-[![Gmail](https://img.shields.io/badge/yousefonus65%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yousefonus65@gmail.com)
+```yaml
+geliştirici : "Yusuf Onuş"
+eğitim      : "Bayburt Üniversitesi · Bilgisayar Programcılığı"
+konum       : "Bayburt, Türkiye"
+ilgi_alanı  :
+  - "Masaüstü Yazılım Mimarisi (C# & .NET Windows Forms)"
+  - "Algoritmik Problem Çözme & Kural Tabanlı Simülasyon Motorları (PHP 8)"
+  - "Oyun Geliştirme Mekanikleri & Etkileşimli Web Arayüzleri (HTML5 / CSS3)"
+hedef       : "Karmaşık problemleri temiz, hızlı ve ölçeklenebilir yazılımlara dönüştürmek."
+```
+
+---
+
+### 🚀 Öne Çıkan Çalışmalar · `Featured Projects`
+
+<p align="center">
+  <a href="https://github.com/yousefonus65-star/001-251701040">
+    <img src="./assets/card-kantin.svg" width="49%" alt="001 Kantinde Kaos" />
+  </a>
+  <a href="https://github.com/yousefonus65-star/vize-yusuf-onus">
+    <img src="./assets/card-winforms.svg" width="49%" alt="Görsel Programlama C# Windows Forms" />
+  </a>
+</p>
+
+---
+
+### 📊 İstatistikler & Aktivite Grafikleri · `Live Telemetry`
+
+> GitHub Actions otomasyonu ile her **6 saatte bir** ve her yeni kod kaydında otomatik olarak güncellenir.
+
+<div align="center">
+  <img src="./assets/cyber-dashboard.svg" width="100%" alt="Yusuf Onuş GitHub İstatistik ve Grafik Paneli" />
+</div>
+
+---
+
+### 🛠️ Teknoloji Yığını & Araçlar · `Tech Stack`
+
+<div align="center">
+  <img src="https://img.shields.io/badge/C%23-091224?style=for-the-badge&logo=dotnet&logoColor=38bdf8&borderColor=0284c7" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET%20WinForms-091224?style=for-the-badge&logo=windows&logoColor=0ea5e9" alt=".NET WinForms" />
+  <img src="https://img.shields.io/badge/PHP%208-091224?style=for-the-badge&logo=php&logoColor=818cf8" alt="PHP 8" />
+  <img src="https://img.shields.io/badge/HTML5-091224?style=for-the-badge&logo=html5&logoColor=f59e0b" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-091224?style=for-the-badge&logo=css3&logoColor=38bdf8" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Git-091224?style=for-the-badge&logo=git&logoColor=f97316" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-091224?style=for-the-badge&logo=githubactions&logoColor=2dd4bf" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Visual%20Studio-091224?style=for-the-badge&logo=visualstudio&logoColor=a855f7" alt="Visual Studio" />
+</div>
+
+<br/>
+
+<div align="center">
+  <sub>⚡ Tasarım &amp; Otomasyon: <b>Yusuf Onuş</b> · <code>@yousefonus65-star</code></sub>
+</div>

@@ -1,0 +1,44 @@
+name: Update Cyber Profile Dashboard
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'assets/cyber-dashboard.svg'
+
+permissions:
+  contents: write
+
+jobs:
+  update-svg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate Live Cyber Dashboard SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/update-dashboard.mjs
+
+      - name: Commit & Push Updated SVG
+        run: |
+          if git diff --quiet assets/cyber-dashboard.svg; then
+            echo "Değişiklik yok, commit atlanıyor."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/cyber-dashboard.svg
+            git commit -m "chore(stats): otomatik grafik ve istatistik güncellemesi [skip ci]"
+            git push
+          fi

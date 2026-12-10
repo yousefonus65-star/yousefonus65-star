@@ -77,7 +77,7 @@
       <rect x="0" y="22" width="3.5" height="60" rx="1.75" fill="#818cf8"/>
       <circle cx="40" cy="52" r="20" fill="#161b40" stroke="#6366f1" stroke-width="1.1"/>
       <text x="40" y="59" text-anchor="middle" class="f-sans" font-size="19">💻</text>
-      <text x="72" y="58" class="f-sans" font-size="31" font-weight="800" fill="#818cf8">46</text>
+      <text x="72" y="58" class="f-sans" font-size="31" font-weight="800" fill="#818cf8">47</text>
       <text x="260" y="45" text-anchor="end" class="f-sans" font-size="14" font-weight="700" fill="#f1f5f9">Commits</text>
       <text x="260" y="66" text-anchor="end" class="f-sans" font-size="11.5" fill="#94a3b8">(Kod Kaydı · Toplam)</text>
     </g>
@@ -167,7 +167,7 @@
   <rect x="20" y="468" width="1160" height="246" rx="16" fill="url(#cardBg)" stroke="#152847" stroke-width="1.3"/>
   <text x="44" y="502" class="f-sans" font-size="17" font-weight="700" fill="#38bdf8">Katkı Grafiği · Contributions</text>
   <text x="1156" y="502" text-anchor="end" class="f-sans" font-size="12.5" fill="#94a3b8">
-    9 Ara <tspan fill="#38bdf8" font-weight="700">+0</tspan> · Son 14 gün <tspan fill="#38bdf8" font-weight="700">+29</tspan> · Son 1 yıl <tspan fill="#f8fafc" font-weight="700">35</tspan>
+    10 Ara <tspan fill="#38bdf8" font-weight="700">+0</tspan> · Son 14 gün <tspan fill="#38bdf8" font-weight="700">+29</tspan> · Son 1 yıl <tspan fill="#f8fafc" font-weight="700">35</tspan>
   </text>
   <g stroke="#132542" stroke-width="1" stroke-dasharray="4 4">
     <line x1="64" y1="540" x2="1136" y2="540"/>
@@ -175,19 +175,19 @@
     <line x1="64" y1="624" x2="1136" y2="624"/>
     <line x1="64" y1="666" x2="1136" y2="666" stroke-dasharray="none" stroke="#1c355c"/>
   </g>
-  <polygon fill="url(#blueArea)" points="64,637.8 140.6,666 217.1,542 293.7,666 370.3,666 446.9,666 523.4,666 600,666 676.6,666 753.1,626.5 829.7,666 906.3,666 982.9,666 1059.4,666 1136,666 1136,666 64,666"/>
-  <polyline class="anim-line" fill="none" stroke="url(#blueLine)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonBlue)" points="64,637.8 140.6,666 217.1,542 293.7,666 370.3,666 446.9,666 523.4,666 600,666 676.6,666 753.1,626.5 829.7,666 906.3,666 982.9,666 1059.4,666 1136,666"/>
+  <polygon fill="url(#blueArea)" points="64,666 140.6,542 217.1,666 293.7,666 370.3,666 446.9,666 523.4,666 600,666 676.6,626.5 753.1,666 829.7,666 906.3,666 982.9,666 1059.4,666 1136,666 1136,666 64,666"/>
+  <polyline class="anim-line" fill="none" stroke="url(#blueLine)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonBlue)" points="64,666 140.6,542 217.1,666 293.7,666 370.3,666 446.9,666 523.4,666 600,666 676.6,626.5 753.1,666 829.7,666 906.3,666 982.9,666 1059.4,666 1136,666"/>
   <g fill="#081224" stroke="#38bdf8" stroke-width="2">
-    <circle class="peak-node" fill="#38bdf8" cx="64" cy="637.8" r="4.5"/>
-    <circle  cx="140.6" cy="666" r="3.5"/>
-    <circle class="peak-node" fill="#38bdf8" cx="217.1" cy="542" r="4.5"/>
+    <circle  cx="64" cy="666" r="3.5"/>
+    <circle class="peak-node" fill="#38bdf8" cx="140.6" cy="542" r="4.5"/>
+    <circle  cx="217.1" cy="666" r="3.5"/>
     <circle  cx="293.7" cy="666" r="3.5"/>
     <circle  cx="370.3" cy="666" r="3.5"/>
     <circle  cx="446.9" cy="666" r="3.5"/>
     <circle  cx="523.4" cy="666" r="3.5"/>
     <circle  cx="600" cy="666" r="3.5"/>
-    <circle  cx="676.6" cy="666" r="3.5"/>
-    <circle class="peak-node" fill="#38bdf8" cx="753.1" cy="626.5" r="4.5"/>
+    <circle class="peak-node" fill="#38bdf8" cx="676.6" cy="626.5" r="4.5"/>
+    <circle  cx="753.1" cy="666" r="3.5"/>
     <circle  cx="829.7" cy="666" r="3.5"/>
     <circle  cx="906.3" cy="666" r="3.5"/>
     <circle  cx="982.9" cy="666" r="3.5"/>
@@ -195,19 +195,18 @@
     <circle  cx="1136" cy="666" r="3.5"/>
   </g>
   <g class="f-sans" font-size="12" font-weight="700" fill="#e0f2fe" text-anchor="middle">
-    <text x="64" y="626.8">5</text>
-    <text x="217.1" y="531">22</text>
-    <text x="753.1" y="615.5">7</text>
+    <text x="140.6" y="531">22</text>
+    <text x="676.6" y="615.5">7</text>
   </g>
   <g class="f-sans" font-size="11.5" fill="#64748b" text-anchor="middle">
-    <text x="64" y="692">25 Kas</text>
-    <text x="217.1" y="692">27 Kas</text>
-    <text x="370.3" y="692">29 Kas</text>
-    <text x="523.4" y="692">1 Ara</text>
-    <text x="676.6" y="692">3 Ara</text>
-    <text x="829.7" y="692">5 Ara</text>
-    <text x="982.9" y="692">7 Ara</text>
-    <text x="1136" y="692">9 Ara</text>
+    <text x="64" y="692">26 Kas</text>
+    <text x="217.1" y="692">28 Kas</text>
+    <text x="370.3" y="692">30 Kas</text>
+    <text x="523.4" y="692">2 Ara</text>
+    <text x="676.6" y="692">4 Ara</text>
+    <text x="829.7" y="692">6 Ara</text>
+    <text x="982.9" y="692">8 Ara</text>
+    <text x="1136" y="692">10 Ara</text>
   </g>
 
   <!-- ROW 5: REPO BREAKDOWN & CUMULATIVE GROWTH -->
@@ -218,21 +217,21 @@
     
     <g transform="translate(0, 0)">
       <text x="0" y="13" font-size="12.5" font-weight="700" fill="#e2e8f0">yousefonus65-star</text>
-      <text x="522" y="13" text-anchor="end" font-size="12" font-weight="700" fill="#6366f1">25 commit · 54%</text>
+      <text x="522" y="13" text-anchor="end" font-size="12" font-weight="700" fill="#6366f1">26 commit · 55%</text>
       <rect x="0" y="20" width="522" height="8" rx="4" fill="#0f1c33"/>
-      <rect x="0" y="20" width="284" height="8" rx="4" fill="#6366f1"/>
+      <rect x="0" y="20" width="289" height="8" rx="4" fill="#6366f1"/>
     </g>
     <g transform="translate(0, 40)">
       <text x="0" y="13" font-size="12.5" font-weight="700" fill="#e2e8f0">001-251701040</text>
       <text x="522" y="13" text-anchor="end" font-size="12" font-weight="700" fill="#0ea5e9">14 commit · 30%</text>
       <rect x="0" y="20" width="522" height="8" rx="4" fill="#0f1c33"/>
-      <rect x="0" y="20" width="159" height="8" rx="4" fill="#0ea5e9"/>
+      <rect x="0" y="20" width="155" height="8" rx="4" fill="#0ea5e9"/>
     </g>
     <g transform="translate(0, 80)">
       <text x="0" y="13" font-size="12.5" font-weight="700" fill="#e2e8f0">vize-yusuf-onus</text>
       <text x="522" y="13" text-anchor="end" font-size="12" font-weight="700" fill="#f59e0b">5 commit · 11%</text>
       <rect x="0" y="20" width="522" height="8" rx="4" fill="#0f1c33"/>
-      <rect x="0" y="20" width="57" height="8" rx="4" fill="#f59e0b"/>
+      <rect x="0" y="20" width="56" height="8" rx="4" fill="#f59e0b"/>
     </g>
     <g transform="translate(0, 120)">
       <text x="0" y="13" font-size="12.5" font-weight="700" fill="#e2e8f0">YusufOnus</text>
@@ -270,11 +269,11 @@
     <text x="1144" y="794">35</text>
   </g>
   <g class="f-sans" font-size="11" fill="#64748b" text-anchor="middle">
-    <text x="646" y="942">13 Haz</text>
-    <text x="745.6" y="942">11 Eki</text>
-    <text x="845.2" y="942">20 Kas</text>
-    <text x="944.8" y="942">30 Kas</text>
-    <text x="1044.4" y="942">5 Ara</text>
-    <text x="1144" y="942">9 Ara</text>
+    <text x="646" y="942">14 Haz</text>
+    <text x="745.6" y="942">12 Eki</text>
+    <text x="845.2" y="942">21 Kas</text>
+    <text x="944.8" y="942">1 Ara</text>
+    <text x="1044.4" y="942">6 Ara</text>
+    <text x="1144" y="942">10 Ara</text>
   </g>
 </svg>

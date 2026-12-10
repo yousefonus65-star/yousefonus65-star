@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- SİNEMATİK HAREKETLİ SİBER BANNER -->
+<!-- SİNEMATİK HAREKETLİ SİBER BANNER (VİDEO KESİTİ) -->
 <img src="./assets/banner.gif" width="100%" alt="Yusuf Onuş Cyber Visor Animated Banner" />
 
 <!-- SİBER HUD KİMLİK PANELİ -->
@@ -43,9 +43,31 @@ hedef       : "Karmaşık problemleri temiz, hızlı ve ölçeklenebilir yazıl�
 
 ---
 
-### 🎬 Sesli Siber Kesit · `Ascension (13 sn · Sesi Aç 🔊)`
+### ⚡ Yeni Minecraft Modpack'im · `The Awakening — Mechanical Realms (v2.1.0)`
 
-https://github.com/user-attachments/assets/0ceac9ea-2a55-44b1-91c1-34f35aff5b4d
+<table align="center">
+  <tr>
+    <td width="220" align="center" valign="middle">
+      <a href="https://www.curseforge.com/minecraft/modpacks/the-awakening-mechanical-realms">
+        <img src="./assets/awakening-cover.jpg" width="210" alt="The Awakening - Mechanical Realms Cover" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://www.curseforge.com/minecraft/modpacks/the-awakening-mechanical-realms">
+        <img src="./assets/card-awakening-modpack.svg" width="100%" alt="The Awakening - Mechanical Realms Modpack Showcase" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/modpacks/the-awakening-mechanical-realms">
+    <img src="https://img.shields.io/badge/CURSEFORGE-HEMEN%20%C4%B0ND%C4%B0R-f16436?style=for-the-badge&logo=curseforge&logoColor=white&labelColor=091224" alt="CurseForge İndir" />
+  </a>
+  <img src="https://img.shields.io/badge/MINECRAFT-1.21.1%20NEOFORGE-38bdf8?style=for-the-badge&logo=minecraft&logoColor=white&labelColor=091224" alt="1.21.1 NeoForge" />
+  <img src="https://img.shields.io/badge/G%C3%96REVLER-191%20(TR%20%2F%20EN)-f59e0b?style=for-the-badge&labelColor=091224" alt="191 Görev TR/EN" />
+  <img src="https://img.shields.io/badge/OPT%C4%B0M%C4%B0ZASYON-Y%C3%9CKSEK%20FPS%20%2B%205%20SHADER-10b981?style=for-the-badge&labelColor=091224" alt="Yüksek FPS" />
+</p>
 
 ---
 

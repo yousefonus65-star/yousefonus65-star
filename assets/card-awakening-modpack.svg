@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" width="100%" role="img" aria-label="The Awakening: Mechanical Realms Minecraft Modpack">
+  <defs>
+    <linearGradient id="bgA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1328"/>
+      <stop offset="100%" stop-color="#060b16"/>
+    </linearGradient>
+    <linearGradient id="accentA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="goldA" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <style>
+      .f { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+      .m { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="817" height="257" rx="16" fill="url(#bgA)" stroke="#1e3a5f" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="817" height="4.5" rx="2" fill="url(#accentA)"/>
+
+  <!-- Header -->
+  <text x="28" y="42" class="f" font-size="22" font-weight="800" fill="url(#goldA)">⚡ THE AWAKENING — MECHANICAL REALMS</text>
+  <rect x="646" y="20" width="148" height="26" rx="13" fill="#172038" stroke="#f59e0b" stroke-width="1.1"/>
+  <text x="720" y="37" text-anchor="middle" class="m" font-size="11.5" font-weight="700" fill="#fde68a">1.21.1 NEOFORGE</text>
+
+  <!-- Subtitle -->
+  <text x="28" y="68" class="f" font-size="13.5" fill="#cbd5e1">
+    Yüksek FPS odaklı RPG + Create 6.0 Minecraft modpack'im · Özel 3D açılış, sesli büyü &amp; özel Koyu Pirinç UI!
+  </text>
+
+  <!-- Feature Pills Row 1 -->
+  <g transform="translate(28, 88)" class="m" font-size="11.5">
+    <rect x="0" y="0" width="182" height="28" rx="7" fill="#0d1b36" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="91" y="18.5" text-anchor="middle" fill="#7dd3fc">🎙️ Mikrofonla Sesli Büyü</text>
+
+    <rect x="192" y="0" width="178" height="28" rx="7" fill="#0d1b36" stroke="#f59e0b" stroke-opacity="0.6"/>
+    <text x="281" y="18.5" text-anchor="middle" fill="#fde68a">⚙️ Create 6.0 + 10 Eklenti</text>
+
+    <rect x="380" y="0" width="192" height="28" rx="7" fill="#0d1b36" stroke="#a855f7" stroke-opacity="0.6"/>
+    <text x="476" y="18.5" text-anchor="middle" fill="#e9d5ff">📖 191 Görev (TR / EN)</text>
+
+    <rect x="582" y="0" width="182" height="28" rx="7" fill="#0d1b36" stroke="#10b981" stroke-opacity="0.6"/>
+    <text x="673" y="18.5" text-anchor="middle" fill="#6ee7b7">🚀 25+ FPS Modu + 5 Shader</text>
+  </g>
+
+  <!-- Feature Highlights -->
+  <g transform="translate(28, 140)" class="f" font-size="13" fill="#94a3b8">
+    <text x="0" y="0">• <tspan fill="#e2e8f0" font-weight="700">The Awakening &amp; King of Curses:</tspan> Süper güçler, Iron's Spells + Incantation sesli büyücülük</text>
+    <text x="0" y="24">• <tspan fill="#e2e8f0" font-weight="700">Özel Görsel Kimlik:</tspan> Kendi skininle 3D açılış animasyonu, canlı GPU menü &amp; 28 koyu pirinç arayüz</text>
+    <text x="0" y="48">• <tspan fill="#e2e8f0" font-weight="700">Epik Bosslar &amp; Co-op:</tspan> Cataclysm, Mutantlar, Champions mini-bosslar, Essential Mod + Lootr</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="28" y1="210" x2="792" y2="210" stroke="#1e325c" stroke-width="1"/>
+  <circle cx="35" cy="234" r="5.5" fill="#f59e0b"/>
+  <text x="49" y="238.5" class="f" font-size="13" font-weight="700" fill="#e2e8f0">CurseForge'da Yayında · v2.1.0 · 165+ Mod</text>
+  <rect x="606" y="219" width="186" height="28" rx="8" fill="#f16436"/>
+  <text x="699" y="237.5" text-anchor="middle" class="m" font-size="12" font-weight="800" fill="#ffffff">CURSEFORGE'DA İNDİR →</text>
+</svg>
